@@ -1,0 +1,16 @@
+name: EcoSword
+version: 1.1.0
+main: com.example.ecosword.EcoSwordPlugin
+api-version: "1.21.11"
+folia-supported: true
+author: EcoDev
+commands:
+  ecosword:
+    description: Nhận kiếm EcoSword hoặc quản lý 18 kỹ năng huyền thoại
+    usage: /ecosword [give|skill <1-18>|gui|list]
+    permission: ecosword.use
+permissions:
+  ecosword.use:
+    default: true
+  ecosword.admin:
+    default: op
